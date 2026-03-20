@@ -8,9 +8,9 @@ August 2025 – October 2025
 
 ## Motivation
 
-Implied volatility surfaces are the backbone of options pricing. Every options desk, every vol trader, and every market-maker builds and monitors IV surfaces. The surface tells you what the market thinks about future volatility across strikes and expirations — and when the surface is wrong, there's money to be made.
+Implied volatility surfaces are the backbone of options pricing. Every options desk, every vol trader, and every market-maker builds and monitors IV surfaces. The surface tells you what the market thinks about future volatility across strikes and expirations, and when the surface is wrong, there's money to be made.
 
-This project started with a simpler question: **can I build a correct IV surface from raw options data?** That turned out to be harder than expected — raw market data is full of stale quotes, wide spreads, and arbitrage violations. Cleaning the data and enforcing no-arbitrage constraints taught me more about options markets than any textbook.
+This project started with a simpler question: **can I build a correct IV surface from raw options data?** That turned out to be harder than expected. Raw market data is full of stale quotes, wide spreads, and arbitrage violations. Cleaning the data and enforcing no-arbitrage constraints taught me more about options markets than any textbook.
 
 But the real question was always: **once you have a clean surface, what can you see that others can't?**
 
